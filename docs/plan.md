@@ -1,0 +1,48 @@
+Project Plan
+- Risks
+    - Procrastination
+        - Impact: 4
+        - Probability: 3
+        - Score: 12
+        - Strategy: Mitigate by giving myself adequate time to work, specific time periods when I will work, and eliminating as many destractions as possible during work periods
+    - Misreading/Misunderstanding Instructions
+        - Impact: 3
+        - Probability: 2
+        - Score: 6
+        - Strategy: Accepted; Not much risk of this ocurring as the instructions are clear
+    - Technical issues
+        - Impact: 3
+        - Probability: 3
+        - Score: 9
+        - Strategy: Accepted, not sure what technical issues will arise, but I will be dealing with them and trouble shooting as I go
+    - Scope Creep
+        - Impact: 4
+        - Probability: 3 
+        - Score: 12
+        - Strategy: Mitigate; I'll be referencing my exemptions often to make sure I'm not attempting anything that is not supposed to be present
+
+- Task Schedule
+    - Study Instuctions and materials 
+        - Duration: 1 hour
+        - Comments: Familiarize myself with the Instructions and materials before I start to mitigate the potential risk of misreading or misunderstanding them
+    - Create File Structure
+        - Duration: .5 Hour
+        - Comments: File Structure first to help me orgnaize my thoughts and compartmentalize the different sections
+    - Revise scope.md
+        - Duration: 1 hour
+        - Comments: incorperate the feedback from peer review
+    - plan.md
+        - Duration: 1 hour
+        - Comments: will build concurrently with the revised scope.md
+    - index.html
+        - Duration: 2 hours
+        - Comments: Given more time to make sure it is professional and presentable
+    - about.html
+        - Duration: 2 hours
+        - Comments: Given more time to make sure it is professional and presentable
+    - style.css
+        - Duration: 1 hour
+        - Comments: dark theme; Sans-serif Fonts
+    - retrospective: 
+        - Duration: 2 hours
+        - Comments: Allowing more time for this for reflection; will break this up into two 1 hour chunks
