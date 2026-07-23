@@ -4,4 +4,4 @@ The purpose of this site is to be a basic portfolio of a theatrical scenic and a
 
 Link to the live [website](https://richeydstovall.github.io)
 
-Link to [docs/]() folder.
+Link to [docs/](/docs) folder.
