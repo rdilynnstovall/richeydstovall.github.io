@@ -1,0 +1,21 @@
+body {
+    Background-color: #535353;
+}
+h1,h2,h3,h4, h5 {
+    Font-Family : 'Verdana', sans-serif;
+    Font-Size : 28px;
+    Color : #2e0d75;
+    margin : 6px
+}
+p {
+    Font-Family : 'Arial', sans-serif;
+    Font-Size : 18px;
+    Color : #050505;
+}
+div {
+    Display : Flex; 
+    Background-Color : #c9c9c9;
+    Border : 4px solid black;
+    Margin : 20px;
+    Padding : 6px;
+}
